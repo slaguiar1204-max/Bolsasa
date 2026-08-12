@@ -33,16 +33,119 @@ a {
 
 header{
   display: flex;
-  justify-content: space-between;
+  justify-content: space-around;
   align-items: center;
   img{
     display: flex;
-    width: 50px;
+    width: 60px;
     height: auto;
   }
 }
 .logo{
   display: flex;
-  width: 150px;
+  width: 250px;
+  
+}
+
+.img_new{
+  background-image:url(imagens/bolsa-wallpaper.jpg);
+ 
+}
+.escrita_new{
+  margin-top: -400px;
+    width: 256px;
+    margin-left: 143px;
+    h1{
+      display:  flex;
+      font-size: 60px;
+    }
+    h2{
+      display: flex;
+      font-size: 13px;
+    width: 400px;
+    font-weight: 500;
+    }
+    button{
+      margin-top: 10px;
+      background: #038f26;
+      height: 50px;
+        width: 130px;
+        color: #f5f6f7;
+    }
+}
+.cards{
+display: flex;
+justify-content: center;
+gap: 30px;
+}
+.card{
+  display: flex;
+  margin-top: 168px;
+  align-items: center;
+  flex-direction: column;
+  h1{
+    font-size: 30px;
+    font-weight: 500;
+  }
+  h2{
+    font-size: medium;
+    font-weight: 400;
+  }
+img{
+  display: flex;
+  width: 250px;
+  height: 250px;
+}
+}
+.rede{
+  display: flex;
+  gap: 5px;  
+ align-items: center;
+ justify-content: center;
+ img{
+  width: 30px;
+ }
 
 }
+.card2{
+  display: flex;
+  margin-top: 108px;
+  align-items: center;
+  flex-direction: column;
+  h1{
+    font-size: 30px;
+    font-weight: 500;
+  }
+  h2{
+    font-size: medium;
+    font-weight: 400;
+  }
+img{
+  display: flex;
+  width: 250px;
+  height: 250px;
+}
+}
+.cards2{
+display: flex;
+justify-content: center;
+gap: 30px;
+
+}
+.politicas{
+  display: flex;
+  justify-content: center;
+  font-size: 10px;
+  gap: 10px;
+  font-weight: 400;
+}
+footer{
+  display: flex;
+  justify-content: center;
+  font-weight: 200;
+  font-size: 10px;
+  background-color: #a9a9a9;
+  height: 20px;
+
+}
+
